@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Premium Experience</title>
+    <meta name="description" content="Calculate your exact age in years, months, and days with our precision age calculator.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1>Age Calculator</h1>
+            <p>Discover your exact age in detail</p>
+        </header>
+
+        <section class="card">
+            <div class="input-grid">
+                <div class="input-group" id="day-group">
+                    <label for="day">Day</label>
+                    <input type="number" id="day" placeholder="DD" min="1" max="31">
+                    <span class="error-msg"></span>
+                </div>
+                <div class="input-group" id="month-group">
+                    <label for="month">Month</label>
+                    <input type="number" id="month" placeholder="MM" min="1" max="12">
+                    <span class="error-msg"></span>
+                </div>
+                <div class="input-group" id="year-group">
+                    <label for="year">Year</label>
+                    <input type="number" id="year" placeholder="YYYY" min="1900">
+                    <span class="error-msg"></span>
+                </div>
+            </div>
+
+            <div class="divider">
+                <button id="calculate-btn" aria-label="Calculate Age">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="46" height="44" viewBox="0 0 46 44"><g fill="none" stroke="#FFF" stroke-width="2"><path d="M1 22.019C.666 21.686.333 21.352 0 21.019c.333-.333.666-.667 1-1 7-7 14-14 21-21 1.333 1.333 2.667 2.667 4 4-7 7-14 14-21 21-1.333-1.333-2.667-2.667-4-4Z"/><path d="M1 22.019c.333.333.666.667 1 1 7 7 14 14 21 21-1.333 1.333-2.667 2.667-4 4-7-7-14-14-21-21 1.333-1.333 2.667-2.667 4-4Z"/><path d="M0 22.019h46"/></g></svg>
+                </button>
+            </div>
+
+            <div class="results">
+                <div class="result-item">
+                    <span class="number" id="result-years">--</span>
+                    <span class="label">years</span>
+                </div>
+                <div class="result-item">
+                    <span class="number" id="result-months">--</span>
+                    <span class="label">months</span>
+                </div>
+                <div class="result-item">
+                    <span class="number" id="result-days">--</span>
+                    <span class="label">days</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
